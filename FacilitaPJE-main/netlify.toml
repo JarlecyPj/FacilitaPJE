@@ -1,0 +1,4 @@
+# O FacilitaPje é um site estático (HTML/CSS/JS): não há etapa de build com Jekyll.
+[build]
+  command = "echo 'Site estático: nenhuma etapa de build necessária'"
+  publish = "."
