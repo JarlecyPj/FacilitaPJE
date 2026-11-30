@@ -12,6 +12,9 @@ import {
     MissingIdentityError,
 } from 'https://esm.sh/@netlify/identity@2.0.1';
 
+const siteRoot = new URL('../../', import.meta.url);
+const sitePath = (path) => new URL(path, siteRoot).pathname;
+
 const views = ['login', 'signup', 'recover', 'reset', 'account'];
 const tabs = document.getElementById('auth-tabs');
 const messageBox = document.getElementById('auth-message');
@@ -132,7 +135,7 @@ document.getElementById('login-form').addEventListener('submit', (e) => {
             const user = await login(email, password);
             clearMessage();
             showMessage(`Bem-vindo(a) de volta, ${user.name || user.email}!`, 'success');
-            setTimeout(() => { window.location.href = '/'; }, 1200);
+            setTimeout(() => { window.location.href = sitePath(''); }, 1200);
         } catch (error) {
             showMessage(friendlyError(error, 'login'));
         }

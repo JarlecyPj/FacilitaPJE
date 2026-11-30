@@ -557,6 +557,21 @@ body {
     transition: transform 0.3s ease;
 }
 
+.image-item[data-process-type="inicial"] .gallery-image,
+.image-item[data-process-type="juntada"] .gallery-image,
+.image-item[data-process-type="consulta"] .gallery-image {
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    background: #f8f9fa;
+}
+
+.image-item[data-process-type="inicial"] .gallery-image:hover,
+.image-item[data-process-type="juntada"] .gallery-image:hover,
+.image-item[data-process-type="consulta"] .gallery-image:hover {
+    transform: none;
+}
+
 .image-item img:hover {
     transform: scale(1.05);
 }

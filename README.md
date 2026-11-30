@@ -41,25 +41,35 @@ O **FacilitaPJE** é um sistema web desenvolvido para simplificar e facilitar o 
 
 ```
 FacilitaPJE/
-├── index.html              # Página principal
-├── styles.css              # Estilos CSS
-├── script.js               # Funcionalidades JavaScript
-├── README.md               # Documentação
-├── imagens/                # Imagens do PJe
-│   ├── PJE Home.png
-│   ├── PJE login.png
-│   ├── PJE Menu Rapido.png
-│   └── ... (outras imagens)
-└── videos/                 # Vídeos tutoriais
-    └── primeiro acesso/
-        └── Primeiro acesso PJE.mp4
+├── index.html                  # Início
+├── sobre/index.html            # Sobre o sistema
+├── passo-a-passo/index.html    # Fluxos e galerias do PJe
+├── tutoriais/index.html        # Tutoriais em vídeo
+├── faq/index.html              # Perguntas frequentes
+├── contato/index.html          # Contato e suporte
+├── entrar/index.html           # Login, cadastro e recuperação de conta
+├── login.html                  # Redirecionamento legado para entrar/
+├── assets/
+│   ├── css/                    # Estilos compartilhados e específicos
+│   ├── js/
+│   │   ├── common.js           # Navegação e comportamentos compartilhados
+│   │   └── pages/              # Scripts específicos de cada seção interativa
+│   ├── imagens/
+│   │   ├── Como Fazer Inicial/
+│   │   ├── Juntada/
+│   │   ├── Consulta/
+│   │   └── pje/                # Imagens gerais do sistema
+│   └── videos/                 # Vídeos tutoriais
+├── netlify.toml
+└── README.md
 ```
 
 ## 🎯 Como Usar
 
 ### 1. Acesso ao Sistema
-- Abra o arquivo `index.html` em qualquer navegador moderno
-- Navegue pelas seções usando o menu superior
+- Abra `index.html` em qualquer navegador moderno ou use um servidor estático
+- Cada seção também pode ser aberta diretamente pela respetiva pasta
+- Navegue pelas páginas usando o menu superior
 
 ### 2. Passo a Passo
 - Selecione o tipo de processo desejado
@@ -168,9 +178,8 @@ O sistema foi desenvolvido com foco na responsividade:
 - Reset do vídeo
 
 ### Navegação
-- Sistema de abas
-- Scroll suave
-- Detecção de seção ativa
+- Páginas separadas com navegação entre rotas
+- Scroll suave para âncoras disponíveis
 - Menu mobile responsivo
 
 ## 🚀 Deploy

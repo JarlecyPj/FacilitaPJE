@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guia completo e interativo para peticionamento eletrônico no PJe. Tutoriais, passo a passo e recursos educativos para advogados e cidadãos.">
+    <meta name="keywords" content="PJe, Processo Judicial Eletrônico, Peticionamento Eletrônico, Tutorial PJe, Guia PJe, Advogado Digital">
+    <meta name="author" content="FacilitaPje">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="FacilitaPje - Sistema de Peticionamento Eletrônico">
+    <meta property="og:description" content="Guia completo e interativo para peticionamento eletrônico no PJe">
+    <meta property="og:locale" content="pt_BR">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="FacilitaPje - Sistema de Peticionamento Eletrônico">
+    <meta name="twitter:description" content="Guia completo e interativo para peticionamento eletrônico no PJe">
+
+    <title>Passo a Passo - FacilitaPje</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/auth.css">
+    <link rel="stylesheet" href="../assets/css/privacy-policy.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body data-page="steps">
+<header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2><i class="fas fa-gavel"></i> FacilitaPje</h2>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="../" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="../sobre/" class="nav-link">Sobre o Sistema</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="../passo-a-passo/" class="nav-link active">Passo a Passo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="../tutoriais/" class="nav-link">Tutoriais</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="../faq/" class="nav-link">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="../contato/" class="nav-link">Contato</a>
+                    </li>
+                </ul>
+                <div class="nav-auth" id="nav-auth">
+                    <a href="../entrar/" class="nav-auth-btn"><i class="fas fa-sign-in-alt"></i> Entrar</a>
+                </div>
+                <div class="nav-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+<main>
+<section id="steps" class="section active">
+            <div class="container">
+                <h2 class="section-title">Passo a Passo do PJe</h2>
+
+                <!-- Menu de Seleção de Tipo de Processo -->
+                <div class="process-type-selector">
+                    <h3>Selecione o tipo de processo:</h3>
+                    <div class="process-type-buttons">
+                        <button class="process-type-btn active" data-type="inicial">
+                            <i class="fas fa-file-plus"></i>
+                            <span>Como Fazer Inicial</span>
+                            <small>Processo de primeira instância</small>
+                        </button>
+                        <button class="process-type-btn" data-type="juntada">
+                            <i class="fas fa-paperclip"></i>
+                            <span>Juntada</span>
+                            <small>Adicionar documentos ao processo</small>
+                        </button>
+                        <button class="process-type-btn" data-type="consulta">
+                            <i class="fas fa-search"></i>
+                            <span>Consulta</span>
+                            <small>Consultar processos existentes</small>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Conteúdo do Tipo de Processo Selecionado -->
+                <div class="process-content">
+                    <!-- Conteúdo Inicial -->
+                    <div class="process-steps active" id="inicial-content">
+                        <h3>Como Fazer um Processo Inicial</h3>
+                        <p class="process-description">
+                            Siga os passos abaixo para criar um novo processo no PJe. Este guia visual irá te auxiliar em cada etapa do processo de peticionamento eletrônico.
+                        </p>
+                        <div class="image-gallery" id="inicial-gallery">
+                            <!-- As imagens serão carregadas dinamicamente via JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Conteúdo Juntada -->
+                    <div class="process-steps" id="juntada-content">
+                        <h3>Como Fazer Juntada de Documentos</h3>
+                        <p class="process-description">
+                            Aprenda como adicionar documentos a um processo já existente no PJe. Esta funcionalidade é essencial para complementar petições e anexar provas.
+                        </p>
+                        <div class="image-gallery" id="juntada-gallery">
+                            <!-- As imagens serão carregadas dinamicamente via JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Conteúdo Consulta -->
+                    <div class="process-steps" id="consulta-content">
+                        <h3>Como Consultar Processos</h3>
+                        <p class="process-description">
+                            Descubra como consultar e acompanhar o andamento dos seus processos no PJe. Aprenda a usar as ferramentas de busca e filtros disponíveis.
+                        </p>
+                        <div class="image-gallery" id="consulta-gallery">
+                            <!-- As imagens serão carregadas dinamicamente via JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Seção de Passos Gerais (mantida para referência) -->
+                <div class="general-steps">
+                    <h3>Passos Gerais do PJe</h3>
+                    <div class="steps-container">
+                        <div class="step-card">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h3>Acesso ao Sistema</h3>
+                                <p>Entre no site do PJe do seu tribunal e faça login com seu certificado digital ou CPF.</p>
+                                <div class="step-details">
+                                    <p><strong>URL:</strong> https://pje.tjsp.jus.br/</p>
+                                    <p><strong>Certificado:</strong> A1 (arquivo) ou A3 (token/cartão)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="step-card">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h3>Nova Petição</h3>
+                                <p>Clique em "Nova Petição" e selecione o tipo de processo desejado.</p>
+                                <div class="step-details">
+                                    <p><strong>Tipos:</strong> Ação, Recurso, Agravo, etc.</p>
+                                    <p><strong>Valor:</strong> Defina o valor da causa se aplicável</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="step-card">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h3>Preenchimento dos Dados</h3>
+                                <p>Preencha as informações das partes, advogados e dados do processo.</p>
+                                <div class="step-details">
+                                    <p><strong>Partes:</strong> Autor, réu, terceiros</p>
+                                    <p><strong>Advogados:</strong> OAB e dados de contato</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="step-card">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h3>Upload de Documentos</h3>
+                                <p>Anexe os documentos necessários em formato PDF.</p>
+                                <div class="step-details">
+                                    <p><strong>Formatos:</strong> PDF, DOC, DOCX</p>
+                                    <p><strong>Tamanho:</strong> Máximo 25MB por arquivo</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="step-card">
+                            <div class="step-number">5</div>
+                            <div class="step-content">
+                                <h3>Revisão e Envio</h3>
+                                <p>Revise todas as informações e envie a petição para distribuição.</p>
+                                <div class="step-details">
+                                    <p><strong>Verificação:</strong> Dados, documentos e assinatura</p>
+                                    <p><strong>Protocolo:</strong> Número gerado automaticamente</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="step-card">
+                            <div class="step-number">6</div>
+                            <div class="step-content">
+                                <h3>Acompanhamento</h3>
+                                <p>Acompanhe o andamento do processo através do sistema.</p>
+                                <div class="step-details">
+                                    <p><strong>Notificações:</strong> Email e sistema</p>
+                                    <p><strong>Prazos:</strong> Controle automático de prazos</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+</main>
+<!-- Modal para Visualização de Imagens -->
+    <div id="imageModal" class="image-modal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Fechar modal">&times;</button>
+            <button class="modal-nav modal-prev" id="modalPrev" aria-label="Imagem anterior">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="modal-nav modal-next" id="modalNext" aria-label="Próxima imagem">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <div class="modal-image-container">
+                <img id="modalImage" src="" alt="Imagem do tutorial">
+                <div class="modal-image-info">
+                    <h3 id="modalTitle"></h3>
+                    <p id="modalDescription"></p>
+                    <div class="modal-counter">
+                        <span id="modalCounter"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FacilitaPje</h3>
+                    <p>Simplificando o peticionamento eletrônico para advogados e cidadãos.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="../sobre/">Sobre o Sistema</a></li>
+                        <li><a href="../passo-a-passo/">Passo a Passo</a></li>
+                        <li><a href="../tutoriais/">Tutoriais</a></li>
+                        <li><a href="../faq/">FAQ</a></li>
+                        <li><a href="#privacy-policy" data-open-privacy-policy>Política de Privacidade (LGPD)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p><a href="mailto:suporte_facilitapje@yahoo.com">suporte_facilitapje@yahoo.com</a></p>
+                    <p><a href="https://wa.me/5527992595402" target="_blank" rel="noopener noreferrer">27992595402</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FacilitaPje. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/pages/passo-a-passo.js"></script>
+<script type="module" src="../assets/js/auth-nav.js"></script>
+<script src="../assets/js/privacy-policy.js"></script>
+<div class="section-navigation">
+        <button class="nav-arrow nav-prev" id="sectionNavPrev" data-href="../sobre/" aria-label="Seção anterior">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+        <button class="nav-arrow nav-next" id="sectionNavNext" data-href="../tutoriais/" aria-label="Próxima seção">
+            <i class="fas fa-chevron-down"></i>
+        </button>
+    </div>
+<a href="https://wa.me/5527992595402" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+</html>

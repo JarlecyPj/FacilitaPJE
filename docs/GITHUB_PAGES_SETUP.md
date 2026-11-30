@@ -6,26 +6,35 @@ O projeto foi reorganizado seguindo as melhores práticas para GitHub Pages:
 
 ```
 FacilitaPJE/
-├── index.html                    # Página principal
-├── README.md                     # Documentação
-├── .gitignore                    # Arquivos ignorados
-├── .nojekyll                     # Configuração GitHub Pages
-├── _config.yml                   # Configuração Jekyll
-├── assets/                       # Recursos organizados
+├── index.html                    # Início
+├── sobre/index.html              # Sobre o sistema
+├── passo-a-passo/index.html      # Fluxos do PJe
+├── tutoriais/index.html          # Tutoriais
+├── faq/index.html                # Perguntas frequentes
+├── contato/index.html            # Contato
+├── entrar/index.html             # Login e cadastro
+├── login.html                    # Redirecionamento legado
+├── README.md
+├── .nojekyll
+├── _config.yml
+├── assets/
 │   ├── css/
-│   │   └── styles.css           # Estilos CSS
 │   ├── js/
-│   │   └── script.js            # JavaScript
-│   ├── images/                  # Imagens do PJe
-│   │   ├── PJE Home.png
-│   │   ├── PJE login.png
-│   │   ├── PJE Menu Rapido.png
-│   │   └── ... (15 imagens)
-│   └── videos/                  # Vídeos tutoriais
-│       └── primeiro acesso/
-│           └── Primeiro acesso PJE.mp4
-└── GITHUB_PAGES_SETUP.md        # Este arquivo
+│   │   ├── common.js
+│   │   └── pages/                # Scripts específicos de cada seção
+│   ├── imagens/
+│   │   ├── Como Fazer Inicial/
+│   │   ├── Juntada/
+│   │   ├── Consulta/
+│   │   └── pje/
+│   └── videos/
+└── docs/GITHUB_PAGES_SETUP.md
 ```
+
+Os estilos permanecem compartilhados em `assets/css/` para manter a aparência
+consistente entre as páginas. Os links internos e recursos das páginas em
+subpastas usam caminhos relativos, compatíveis com o subcaminho `/FacilitaPJE/`
+do GitHub Pages.
 
 ## 🔧 Configuração do GitHub Pages
 
@@ -97,8 +106,8 @@ Após a configuração, o site estará disponível em:
 ## 🔧 Solução de Problemas
 
 ### **Imagens não carregam:**
-- Verifique se a pasta `assets/images/` foi enviada
-- Confirme os caminhos no JavaScript
+- Verifique se as pastas de imagens em `assets/imagens/` foram enviadas
+- Confirme os caminhos relativos em `assets/js/pages/passo-a-passo.js`
 - Teste URLs diretas das imagens
 
 ### **Vídeo não reproduz:**
@@ -112,8 +121,8 @@ Após a configuração, o site estará disponível em:
 - Limpe cache do navegador
 
 ### **JavaScript não funciona:**
-- Verifique se `assets/js/script.js` foi enviado
-- Confirme o caminho no HTML
+- Verifique se `assets/js/common.js` e os scripts em `assets/js/pages/` foram enviados
+- Confirme os caminhos nos HTML de cada página
 - Verifique console para erros
 
 ## 📊 Monitoramento

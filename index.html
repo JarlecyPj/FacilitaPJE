@@ -19,7 +19,7 @@
     <meta name="twitter:title" content="FacilitaPje - Sistema de Peticionamento Eletrônico">
     <meta name="twitter:description" content="Guia completo e interativo para peticionamento eletrônico no PJe">
     
-    <title>FacilitaPje - Sistema de Peticionamento Eletrônico</title>
+    <title>Início - FacilitaPje</title>
     <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="stylesheet" href="assets/css/auth.css">
     <link rel="stylesheet" href="assets/css/privacy-policy.css">
@@ -27,9 +27,8 @@
     <!-- EmailJS -->
     <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
 </head>
-<body>
-    <!-- Header e Menu de Navegação -->
-    <header class="header">
+<body data-page="home">
+<header class="header">
         <nav class="navbar">
             <div class="nav-container">
                 <div class="nav-logo">
@@ -37,26 +36,26 @@
                 </div>
                 <ul class="nav-menu" id="nav-menu">
                     <li class="nav-item">
-                        <a href="#home" class="nav-link active">Início</a>
+                        <a href="./" class="nav-link active">Início</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#about" class="nav-link">Sobre o Sistema</a>
+                        <a href="sobre/" class="nav-link">Sobre o Sistema</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#steps" class="nav-link">Passo a Passo</a>
+                        <a href="passo-a-passo/" class="nav-link">Passo a Passo</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#tutorials" class="nav-link">Tutoriais</a>
+                        <a href="tutoriais/" class="nav-link">Tutoriais</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#faq" class="nav-link">FAQ</a>
+                        <a href="faq/" class="nav-link">FAQ</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#contact" class="nav-link">Contato</a>
+                        <a href="contato/" class="nav-link">Contato</a>
                     </li>
                 </ul>
                 <div class="nav-auth" id="nav-auth">
-                    <a href="/login.html" class="nav-auth-btn"><i class="fas fa-sign-in-alt"></i> Entrar</a>
+                    <a href="entrar/" class="nav-auth-btn"><i class="fas fa-sign-in-alt"></i> Entrar</a>
                 </div>
                 <div class="nav-toggle" id="mobile-menu">
                     <span class="bar"></span>
@@ -66,19 +65,16 @@
             </div>
         </nav>
     </header>
-
-    <!-- Seção Principal -->
-    <main>
-        <!-- Seção Home -->
-        <section id="home" class="section active">
+<main>
+<section id="home" class="section active">
             <div class="hero">
                 <div class="hero-content">
                     <h1>FacilitaPje</h1>
                     <h2>FacilitaPje — Seu guia para os sistemas judiciais eletrônicos.</h2>
                     <p>O FacilitaPje é uma plataforma criada para orientar e capacitar usuários no uso dos sistemas judiciais eletrônicos, tornando o acesso à Justiça mais simples e eficiente</p>
                     <div class="hero-buttons">
-                        <a href="#steps" class="btn btn-primary" onclick="event.preventDefault(); showSection('steps');">Começar Agora</a>
-                        <a href="#about" class="btn btn-secondary" onclick="event.preventDefault(); showSection('about');">Saiba Mais</a>
+                        <a href="passo-a-passo/" class="btn btn-primary">Começar Agora</a>
+                        <a href="sobre/" class="btn btn-secondary">Saiba Mais</a>
                     </div>
                 </div>
                 <div class="hero-image">
@@ -86,417 +82,9 @@
                 </div>
             </div>
         </section>
+</main>
 
-        <!-- Seção Sobre o Sistema -->
-        <section id="about" class="section">
-            <div class="container">
-                <h2 class="section-title">Sobre o FacilitaPJe</h2>
-                
-                <!-- Slogan ou Frase de Impacto -->
-                <div class="about-slogan">
-                    <h3 class="slogan-text">FacilitaPJe — Aprenda a usar a Justiça Digital de forma simples e prática.</h3>
-                </div>
-
-                <div class="about-content">
-                    <div class="about-text">
-                        <!-- Objetivo Principal -->
-                        <div class="about-section">
-                            <h3><i class="fas fa-bullseye"></i> Objetivo Principal</h3>
-                            <p>Nosso objetivo é capacitar usuários a navegar com segurança e eficiência pelo Processo Judicial Eletrônico (PJe), oferecendo tutoriais, exemplos práticos e dicas úteis. O FacilitaPJe tem como missão ensinar e orientar advogados e cidadãos no uso dos sistemas judiciais eletrônicos.</p>
-                        </div>
-
-                        <!-- Quem Pode Usar -->
-                        <div class="about-section">
-                            <h3><i class="fas fa-users"></i> Quem Pode Usar</h3>
-                            <p>O FacilitaPJe é destinado a:</p>
-                            <ul class="benefits-list">
-                                <li><i class="fas fa-user-tie"></i> <strong>Advogados iniciantes</strong> que estão começando a trabalhar com processos eletrônicos</li>
-                                <li><i class="fas fa-graduation-cap"></i> <strong>Estudantes de Direito</strong> que precisam aprender sobre peticionamento eletrônico</li>
-                                <li><i class="fas fa-user"></i> <strong>Cidadãos</strong> que precisam acessar e acompanhar seus processos</li>
-                                <li><i class="fas fa-briefcase"></i> <strong>Profissionais do Direito</strong> que desejam aprimorar seus conhecimentos</li>
-                            </ul>
-                        </div>
-
-                        <!-- Principais Recursos -->
-                        <div class="about-section">
-                            <h3><i class="fas fa-tools"></i> Principais Recursos Oferecidos</h3>
-                            <div class="resources-grid">
-                                <div class="resource-item">
-                                    <i class="fas fa-images"></i>
-                                    <h4>Tutoriais Passo a Passo</h4>
-                                    <p>Guias visuais com imagens detalhadas para cada etapa do processo</p>
-                                </div>
-                                <div class="resource-item">
-                                    <i class="fas fa-video"></i>
-                                    <h4>Vídeos Explicativos</h4>
-                                    <p>Conteúdo em vídeo para facilitar o aprendizado visual</p>
-                                </div>
-                                <div class="resource-item">
-                                    <i class="fas fa-question-circle"></i>
-                                    <h4>FAQ com Dúvidas Comuns</h4>
-                                    <p>Respostas para as perguntas mais frequentes sobre o PJe</p>
-                                </div>
-                                <div class="resource-item">
-                                    <i class="fas fa-file-alt"></i>
-                                    <h4>Exemplos Práticos</h4>
-                                    <p>Exemplos reais de peticionamento, juntada e consulta processual</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Benefícios do Aprendizado -->
-                        <div class="about-section">
-                            <h3><i class="fas fa-star"></i> Benefícios do Aprendizado</h3>
-                            <ul class="benefits-list">
-                                <li><i class="fas fa-clock"></i> <strong>Economia de tempo</strong> ao usar o sistema corretamente</li>
-                                <li><i class="fas fa-shield-alt"></i> <strong>Redução de erros</strong> no peticionamento</li>
-                                <li><i class="fas fa-user-shield"></i> <strong>Maior autonomia</strong> para advogados e cidadãos</li>
-                                <li><i class="fas fa-eye"></i> <strong>Transparência e confiança</strong> no uso da Justiça digital</li>
-                                <li><i class="fas fa-check-circle"></i> <strong>Agilidade</strong> na tramitação processual</li>
-                                <li><i class="fas fa-leaf"></i> <strong>Sustentabilidade</strong> ambiental com redução de papel</li>
-                            </ul>
-                        </div>
-
-                        <!-- Contato e Suporte -->
-                        <div class="about-section">
-                            <h3><i class="fas fa-envelope"></i> Contato e Suporte</h3>
-                            <p>Precisa de ajuda ou tem dúvidas? Entre em contato conosco:</p>
-                            <div class="contact-info-box">
-                                <p><i class="fas fa-envelope"></i> <a href="mailto:suporte_facilitapje@yahoo.com">suporte_facilitapje@yahoo.com</a></p>
-                                <p><i class="fas fa-phone"></i> <a href="https://wa.me/5527992595402" target="_blank" rel="noopener noreferrer">(27) 99259-5402</a></p>
-                                <p><i class="fas fa-info-circle"></i> Nosso projeto é colaborativo e acessível. Estamos aqui para ajudar você!</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="about-image">
-                        <i class="fas fa-laptop-code"></i>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seção Passo a Passo -->
-        <section id="steps" class="section">
-            <div class="container">
-                <h2 class="section-title">Passo a Passo do PJe</h2>
-                
-                <!-- Menu de Seleção de Tipo de Processo -->
-                <div class="process-type-selector">
-                    <h3>Selecione o tipo de processo:</h3>
-                    <div class="process-type-buttons">
-                        <button class="process-type-btn active" data-type="inicial">
-                            <i class="fas fa-file-plus"></i>
-                            <span>Como Fazer Inicial</span>
-                            <small>Processo de primeira instância</small>
-                        </button>
-                        <button class="process-type-btn" data-type="juntada">
-                            <i class="fas fa-paperclip"></i>
-                            <span>Juntada</span>
-                            <small>Adicionar documentos ao processo</small>
-                        </button>
-                        <button class="process-type-btn" data-type="consulta">
-                            <i class="fas fa-search"></i>
-                            <span>Consulta</span>
-                            <small>Consultar processos existentes</small>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Conteúdo do Tipo de Processo Selecionado -->
-                <div class="process-content">
-                    <!-- Conteúdo Inicial -->
-                    <div class="process-steps active" id="inicial-content">
-                        <h3>Como Fazer um Processo Inicial</h3>
-                        <p class="process-description">
-                            Siga os passos abaixo para criar um novo processo no PJe. Este guia visual irá te auxiliar em cada etapa do processo de peticionamento eletrônico.
-                        </p>
-                        <div class="image-gallery" id="inicial-gallery">
-                            <!-- As imagens serão carregadas dinamicamente via JavaScript -->
-                        </div>
-                    </div>
-
-                    <!-- Conteúdo Juntada -->
-                    <div class="process-steps" id="juntada-content">
-                        <h3>Como Fazer Juntada de Documentos</h3>
-                        <p class="process-description">
-                            Aprenda como adicionar documentos a um processo já existente no PJe. Esta funcionalidade é essencial para complementar petições e anexar provas.
-                        </p>
-                        <div class="image-gallery" id="juntada-gallery">
-                            <!-- As imagens serão carregadas dinamicamente via JavaScript -->
-                        </div>
-                    </div>
-
-                    <!-- Conteúdo Consulta -->
-                    <div class="process-steps" id="consulta-content">
-                        <h3>Como Consultar Processos</h3>
-                        <p class="process-description">
-                            Descubra como consultar e acompanhar o andamento dos seus processos no PJe. Aprenda a usar as ferramentas de busca e filtros disponíveis.
-                        </p>
-                        <div class="image-gallery" id="consulta-gallery">
-                            <!-- As imagens serão carregadas dinamicamente via JavaScript -->
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Seção de Passos Gerais (mantida para referência) -->
-                <div class="general-steps">
-                    <h3>Passos Gerais do PJe</h3>
-                    <div class="steps-container">
-                        <div class="step-card">
-                            <div class="step-number">1</div>
-                            <div class="step-content">
-                                <h3>Acesso ao Sistema</h3>
-                                <p>Entre no site do PJe do seu tribunal e faça login com seu certificado digital ou CPF.</p>
-                                <div class="step-details">
-                                    <p><strong>URL:</strong> https://pje.tjsp.jus.br/</p>
-                                    <p><strong>Certificado:</strong> A1 (arquivo) ou A3 (token/cartão)</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="step-card">
-                            <div class="step-number">2</div>
-                            <div class="step-content">
-                                <h3>Nova Petição</h3>
-                                <p>Clique em "Nova Petição" e selecione o tipo de processo desejado.</p>
-                                <div class="step-details">
-                                    <p><strong>Tipos:</strong> Ação, Recurso, Agravo, etc.</p>
-                                    <p><strong>Valor:</strong> Defina o valor da causa se aplicável</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="step-card">
-                            <div class="step-number">3</div>
-                            <div class="step-content">
-                                <h3>Preenchimento dos Dados</h3>
-                                <p>Preencha as informações das partes, advogados e dados do processo.</p>
-                                <div class="step-details">
-                                    <p><strong>Partes:</strong> Autor, réu, terceiros</p>
-                                    <p><strong>Advogados:</strong> OAB e dados de contato</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="step-card">
-                            <div class="step-number">4</div>
-                            <div class="step-content">
-                                <h3>Upload de Documentos</h3>
-                                <p>Anexe os documentos necessários em formato PDF.</p>
-                                <div class="step-details">
-                                    <p><strong>Formatos:</strong> PDF, DOC, DOCX</p>
-                                    <p><strong>Tamanho:</strong> Máximo 25MB por arquivo</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="step-card">
-                            <div class="step-number">5</div>
-                            <div class="step-content">
-                                <h3>Revisão e Envio</h3>
-                                <p>Revise todas as informações e envie a petição para distribuição.</p>
-                                <div class="step-details">
-                                    <p><strong>Verificação:</strong> Dados, documentos e assinatura</p>
-                                    <p><strong>Protocolo:</strong> Número gerado automaticamente</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="step-card">
-                            <div class="step-number">6</div>
-                            <div class="step-content">
-                                <h3>Acompanhamento</h3>
-                                <p>Acompanhe o andamento do processo através do sistema.</p>
-                                <div class="step-details">
-                                    <p><strong>Notificações:</strong> Email e sistema</p>
-                                    <p><strong>Prazos:</strong> Controle automático de prazos</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seção Tutoriais -->
-        <section id="tutorials" class="section">
-            <div class="container">
-                <h2 class="section-title">Tutoriais em Vídeo</h2>
-                <div class="tutorials-grid">
-                    <div class="tutorial-card">
-                        <div class="tutorial-icon">
-                            <i class="fas fa-play-circle"></i>
-                        </div>
-                        <h3>Primeiro Acesso</h3>
-                        <p>Como fazer o primeiro acesso ao sistema PJe e configurar seu perfil.</p>
-                        <button class="btn btn-outline" onclick="openVideoModal('assets/videos/primeiro acesso/Primeiro acesso PJE.mp4', 'Primeiro Acesso ao PJe', 'Aprenda como fazer seu primeiro acesso ao sistema PJe e configurar seu perfil adequadamente.')">Assistir</button>
-                    </div>
-
-                    <div class="tutorial-card">
-                        <div class="tutorial-icon">
-                            <i class="fas fa-file-alt"></i>
-                        </div>
-                        <h3>Criando uma Petição</h3>
-                        <p>Passo a passo detalhado para criar sua primeira petição no sistema.</p>
-                        <button class="btn btn-outline" disabled title="Vídeo em breve" aria-label="Vídeo em breve - Criando uma Petição">Em Breve</button>
-                    </div>
-
-                    <div class="tutorial-card">
-                        <div class="tutorial-icon">
-                            <i class="fas fa-upload"></i>
-                        </div>
-                        <h3>Upload de Documentos</h3>
-                        <p>Como anexar documentos corretamente e evitar problemas.</p>
-                        <button class="btn btn-outline" disabled title="Vídeo em breve" aria-label="Vídeo em breve - Upload de Documentos">Em Breve</button>
-                    </div>
-
-                    <div class="tutorial-card">
-                        <div class="tutorial-icon">
-                            <i class="fas fa-search"></i>
-                        </div>
-                        <h3>Consultando Processos</h3>
-                        <p>Como consultar e acompanhar o andamento dos seus processos.</p>
-                        <button class="btn btn-outline" disabled title="Vídeo em breve" aria-label="Vídeo em breve - Consultando Processos">Em Breve</button>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seção FAQ -->
-        <section id="faq" class="section">
-            <div class="container">
-                <h2 class="section-title">Perguntas Frequentes</h2>
-                <div class="faq-container">
-                    <div class="faq-item">
-                        <div class="faq-question">
-                            <h3>Qual certificado digital usar no PJe?</h3>
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                        <div class="faq-answer">
-                            <p>O PJe aceita certificados digitais A1 (arquivo) e A3 (token ou cartão). Ambos devem ser emitidos por Autoridade Certificadora credenciada pela ICP-Brasil.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <div class="faq-question">
-                            <h3>Posso anexar documentos em outros formatos?</h3>
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                        <div class="faq-answer">
-                            <p>O sistema aceita principalmente arquivos PDF, mas também DOC e DOCX. Recomenda-se sempre converter para PDF para garantir a integridade do documento.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <div class="faq-question">
-                            <h3>Como acompanhar o andamento do processo?</h3>
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                        <div class="faq-answer">
-                            <p>Você pode acompanhar através do próprio sistema PJe, onde receberá notificações por email sobre movimentações importantes no processo, caso tenha ativado a função de push.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <div class="faq-question">
-                            <h3>O que fazer se esquecer a senha?</h3>
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                        <div class="faq-answer">
-                            <p>Use a opção "Esqueci minha senha" na tela de login. O sistema enviará instruções para redefinição por email.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seção Contato -->
-        <section id="contact" class="section">
-            <div class="container">
-                <h2 class="section-title">Contato e Suporte</h2>
-                <div class="contact-content">
-                    <div class="contact-info">
-                        <h3>Precisa de Ajuda?</h3>
-                        <p>Nossa equipe está pronta para ajudar você com dúvidas sobre o sistema PJe.</p>
-                        
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h4>Email</h4>
-                                <p>suporte_facilitapje@yahoo.com</p>
-                            </div>
-                        </div>
-
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <h4>Telefone</h4>
-                                <p><a href="https://wa.me/5527992595402" target="_blank" rel="noopener noreferrer">27992595402</a></p>
-                            </div>
-                        </div>
-
-                        <div class="contact-item">
-                            <i class="fas fa-clock"></i>
-                            <div>
-                                <h4>Horário de Atendimento</h4>
-                                <p>Segunda a Sexta: 8h às 18h</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="contact-actions">
-                        <h3>Fale Conosco</h3>
-                        <p>Envie um email para <a href="mailto:suporte_facilitapje@yahoo.com">suporte_facilitapje@yahoo.com</a> ou clique no telefone ao lado para iniciar uma conversa pelo WhatsApp.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Modal para Visualização de Imagens -->
-    <div id="imageModal" class="image-modal">
-        <div class="modal-overlay" id="modalOverlay"></div>
-        <div class="modal-content">
-            <button class="modal-close" id="modalClose" aria-label="Fechar modal">&times;</button>
-            <button class="modal-nav modal-prev" id="modalPrev" aria-label="Imagem anterior">
-                <i class="fas fa-chevron-left"></i>
-            </button>
-            <button class="modal-nav modal-next" id="modalNext" aria-label="Próxima imagem">
-                <i class="fas fa-chevron-right"></i>
-            </button>
-            <div class="modal-image-container">
-                <img id="modalImage" src="" alt="Imagem do tutorial">
-                <div class="modal-image-info">
-                    <h3 id="modalTitle"></h3>
-                    <p id="modalDescription"></p>
-                    <div class="modal-counter">
-                        <span id="modalCounter"></span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Modal para Visualização de Vídeos -->
-    <div id="videoModal" class="video-modal">
-        <div class="modal-overlay" id="videoModalOverlay"></div>
-        <div class="modal-content video-modal-content">
-            <button class="modal-close" id="videoModalClose" aria-label="Fechar vídeo">&times;</button>
-            <div class="video-container">
-                <video id="modalVideo" controls preload="metadata">
-                    <source src="" type="video/mp4">
-                    Seu navegador não suporta a reprodução de vídeos.
-                </video>
-                <div class="video-info">
-                    <h3 id="videoTitle"></h3>
-                    <p id="videoDescription"></p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Footer -->
-    <footer class="footer">
+<footer class="footer">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
@@ -506,10 +94,10 @@
                 <div class="footer-section">
                     <h4>Links Úteis</h4>
                     <ul>
-                        <li><a href="#about">Sobre o Sistema</a></li>
-                        <li><a href="#steps">Passo a Passo</a></li>
-                        <li><a href="#tutorials">Tutoriais</a></li>
-                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="sobre/">Sobre o Sistema</a></li>
+                        <li><a href="passo-a-passo/">Passo a Passo</a></li>
+                        <li><a href="tutoriais/">Tutoriais</a></li>
+                        <li><a href="faq/">FAQ</a></li>
                         <li><a href="#privacy-policy" data-open-privacy-policy>Política de Privacidade (LGPD)</a></li>
                     </ul>
                 </div>
@@ -524,23 +112,18 @@
             </div>
         </div>
     </footer>
-
-    <script src="assets/js/script.js"></script>
-    <script type="module" src="assets/js/auth-nav.js"></script>
-    <script src="assets/js/privacy-policy.js"></script>
-    
-    <!-- Botões de Navegação entre Seções -->
-    <div class="section-navigation">
+<script src="assets/js/common.js"></script>
+<script type="module" src="assets/js/auth-nav.js"></script>
+<script src="assets/js/privacy-policy.js"></script>
+<div class="section-navigation">
         <button class="nav-arrow nav-prev" id="sectionNavPrev" aria-label="Seção anterior">
             <i class="fas fa-chevron-up"></i>
         </button>
-        <button class="nav-arrow nav-next" id="sectionNavNext" aria-label="Próxima seção">
+        <button class="nav-arrow nav-next" id="sectionNavNext" data-href="sobre/" aria-label="Próxima seção">
             <i class="fas fa-chevron-down"></i>
         </button>
     </div>
-    
-    <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/5527992595402" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat no WhatsApp">
+<a href="https://wa.me/5527992595402" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat no WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
 </body>
