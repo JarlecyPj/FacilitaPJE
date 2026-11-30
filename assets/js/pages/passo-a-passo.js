@@ -74,6 +74,48 @@ const imageData = {
             description: 'Informe as características aplicáveis e o valor da causa; depois, salve.',
             alt: 'Aba Características do processo, com campos de características e valor da causa visíveis.',
             step: 10
+        },
+        {
+            src: '../assets/imagens/Como%20Fazer%20Inicial/11%20-%20Adicionar%20a%20Peti%C3%A7%C3%A3o%20Inicial.png',
+            title: 'Adicionar a Petição Inicial',
+            description: 'Na aba "Incluir Petições e Documentos", verifique o tipo de documento ("Petição Inicial") e a descrição, mantenha a opção "Arquivo PDF" (ou "Editor de texto", conforme o caso) e clique em "Adicionar" para anexar a petição inicial.',
+            alt: 'Aba Incluir Petições e Documentos do PJe com os campos da Petição Inicial e o botão Adicionar para anexar o documento.',
+            step: 11
+        },
+        {
+            src: '../assets/imagens/Como%20Fazer%20Inicial/12%20-%20Adicionar%20os%20Anexos%20caso%20haja.png',
+            title: 'Adicionar os Anexos caso haja',
+            description: 'Com a petição inicial incluída (ex.: Petição.pdf), utilize a seção "Anexos" e clique em "Adicionar" para incluir documentos complementares nos formatos suportados, se necessário.',
+            alt: 'Seção Anexos do PJe com o botão Adicionar para incluir documentos complementares à petição inicial.',
+            step: 12
+        },
+        {
+            src: '../assets/imagens/Como%20Fazer%20Inicial/13%20-%20Clicar%20no%20Assinar%20Documentos.png',
+            title: 'Clicar no Assinar Documentos',
+            description: 'Após incluir a petição inicial e os anexos pertinentes, clique no botão "Assinar Documento(s)" no canto inferior direito para realizar a assinatura digital.',
+            alt: 'Tela de documentos do PJe com o botão Assinar Documento(s) no canto inferior direito para iniciar a assinatura digital.',
+            step: 13
+        },
+        {
+            src: '../assets/imagens/Como%20Fazer%20Inicial/14%20-%20Selecione%20a%20Competencia%20Desejada%20-%20Caso%20o%20sistema%20n%C3%A3o%20a%20tenha%20identificado.png',
+            title: 'Selecione a Competência Desejada',
+            description: 'Na aba "Protocolar Inicial", caso o sistema informe que há mais de uma competência possível para a jurisdição, classe, assuntos ou partes selecionadas, selecione a competência desejada na caixa de seleção.',
+            alt: 'Aba Protocolar Inicial do PJe com a caixa de seleção da competência disponível para escolha.',
+            step: 14
+        },
+        {
+            src: '../assets/imagens/Como%20Fazer%20Inicial/15%20-%20Verificar%20se%20os%20dados%20est%C3%A3o%20corretos.png',
+            title: 'Verificar se os dados estão corretos',
+            description: 'Confira atentamente as informações exibidas em "Dados do processo" (jurisdição, classe, valor da causa etc.), "Detalhes do processo" e na tabela de "Documentos" antes de concluir.',
+            alt: 'Aba Protocolar Inicial com os dados do processo, detalhes e tabela de documentos para conferência.',
+            step: 15
+        },
+        {
+            src: '../assets/imagens/Como%20Fazer%20Inicial/16%20-%20Clicar%20no%20Bot%C3%A3o%20Protocolar%20ap%C3%B3s%20ralizar%20a%20verifica%C3%A7%C3%A3o%20dos%20Dados.png',
+            title: 'Clicar no Botão Protocolar',
+            description: 'Após confirmar que todos os dados e documentos estão corretos na aba "Protocolar Inicial", clique no botão "Protocolar" para finalizar o envio do processo.',
+            alt: 'Aba Protocolar Inicial do PJe com o botão Protocolar para finalizar o envio do processo.',
+            step: 16
         }
     ],
     juntada: [
